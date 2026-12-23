@@ -5,45 +5,13 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:青岛赶海潮汐
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-SUMMARY:赶海 10:00
-DTSTART;TZID=Asia/Shanghai:20261223T080000
-DTEND;TZID=Asia/Shanghai:20261223T110000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612231000--192@calendar.local
-DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-23 
- 10:00\\n潮高估算：-1.92 米\\n建议：低潮前约2小时到低潮
- 后约1小时；请注意泥滩湿滑和现场安全。
-LOCATION:青岛北站白泥地公园
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:赶海提醒
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:赶海 23:00
-DTSTART;TZID=Asia/Shanghai:20261223T210000
-DTEND;TZID=Asia/Shanghai:20261224T000000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612232300--95@calendar.local
-DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-23 
- 23:00\\n潮高估算：-0.95 米\\n建议：低潮前约2小时到低潮
- 后约1小时；请注意泥滩湿滑和现场安全。
-LOCATION:青岛北站白泥地公园
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:赶海提醒
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:赶海 11:00
 DTSTART;TZID=Asia/Shanghai:20261224T090000
 DTEND;TZID=Asia/Shanghai:20261224T120000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612241100--204@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612241100--203@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-24 
- 11:00\\n潮高估算：-2.04 米\\n建议：低潮前约2小时到低潮
+ 11:00\\n潮高估算：-2.03 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -56,10 +24,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 23:00
 DTSTART;TZID=Asia/Shanghai:20261224T210000
 DTEND;TZID=Asia/Shanghai:20261225T000000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612242300--90@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612242300--92@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-24 
- 23:00\\n潮高估算：-0.90 米\\n建议：低潮前约2小时到低潮
+ 23:00\\n潮高估算：-0.92 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -72,10 +40,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 12:00
 DTSTART;TZID=Asia/Shanghai:20261225T100000
 DTEND;TZID=Asia/Shanghai:20261225T130000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612251200--230@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612251200--243@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-25 
- 12:00\\n潮高估算：-2.30 米\\n建议：低潮前约2小时到低潮
+ 12:00\\n潮高估算：-2.43 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -88,10 +56,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 00:00
 DTSTART;TZID=Asia/Shanghai:20261225T220000
 DTEND;TZID=Asia/Shanghai:20261226T010000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612260000--123@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612260000--124@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-26 
- 00:00\\n潮高估算：-1.23 米\\n建议：低潮前约2小时到低潮
+ 00:00\\n潮高估算：-1.24 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -104,10 +72,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 12:00
 DTSTART;TZID=Asia/Shanghai:20261226T100000
 DTEND;TZID=Asia/Shanghai:20261226T130000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612261200--288@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612261200--292@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-26 
- 12:00\\n潮高估算：-2.88 米\\n建议：低潮前约2小时到低潮
+ 12:00\\n潮高估算：-2.92 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -120,10 +88,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 01:00
 DTSTART;TZID=Asia/Shanghai:20261226T230000
 DTEND;TZID=Asia/Shanghai:20261227T020000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612270100--167@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612270100--163@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-27 
- 01:00\\n潮高估算：-1.67 米\\n建议：低潮前约2小时到低潮
+ 01:00\\n潮高估算：-1.63 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -136,10 +104,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 13:00
 DTSTART;TZID=Asia/Shanghai:20261227T110000
 DTEND;TZID=Asia/Shanghai:20261227T140000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612271300--262@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612271300--259@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-27 
- 13:00\\n潮高估算：-2.62 米\\n建议：低潮前约2小时到低潮
+ 13:00\\n潮高估算：-2.59 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -152,10 +120,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 02:00
 DTSTART;TZID=Asia/Shanghai:20261228T000000
 DTEND;TZID=Asia/Shanghai:20261228T030000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612280200--122@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612280200--125@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-28 
- 02:00\\n潮高估算：-1.22 米\\n建议：低潮前约2小时到低潮
+ 02:00\\n潮高估算：-1.25 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -168,10 +136,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 14:00
 DTSTART;TZID=Asia/Shanghai:20261228T120000
 DTEND;TZID=Asia/Shanghai:20261228T150000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612281400--229@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612281400--228@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-28 
- 14:00\\n潮高估算：-2.29 米\\n建议：低潮前约2小时到低潮
+ 14:00\\n潮高估算：-2.28 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -184,10 +152,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 03:00
 DTSTART;TZID=Asia/Shanghai:20261229T010000
 DTEND;TZID=Asia/Shanghai:20261229T040000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612290300--130@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612290300--120@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-29 
- 03:00\\n潮高估算：-1.30 米\\n建议：低潮前约2小时到低潮
+ 03:00\\n潮高估算：-1.20 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -200,10 +168,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 15:00
 DTSTART;TZID=Asia/Shanghai:20261229T130000
 DTEND;TZID=Asia/Shanghai:20261229T160000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612291500--197@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612291500--198@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-29 
- 15:00\\n潮高估算：-1.97 米\\n建议：低潮前约2小时到低潮
+ 15:00\\n潮高估算：-1.98 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -216,10 +184,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 03:00
 DTSTART;TZID=Asia/Shanghai:20261230T010000
 DTEND;TZID=Asia/Shanghai:20261230T040000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612300300--125@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612300300--124@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-30 
- 03:00\\n潮高估算：-1.25 米\\n建议：低潮前约2小时到低潮
+ 03:00\\n潮高估算：-1.24 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -232,10 +200,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 16:00
 DTSTART;TZID=Asia/Shanghai:20261230T140000
 DTEND;TZID=Asia/Shanghai:20261230T170000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612301600--159@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612301600--154@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-30 
- 16:00\\n潮高估算：-1.59 米\\n建议：低潮前约2小时到低潮
+ 16:00\\n潮高估算：-1.54 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -248,10 +216,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 04:00
 DTSTART;TZID=Asia/Shanghai:20261231T020000
 DTEND;TZID=Asia/Shanghai:20261231T050000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612310400--131@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612310400--113@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-31 
- 04:00\\n潮高估算：-1.31 米\\n建议：低潮前约2小时到低潮
+ 04:00\\n潮高估算：-1.13 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -264,10 +232,10 @@ BEGIN:VEVENT
 SUMMARY:赶海 17:00
 DTSTART;TZID=Asia/Shanghai:20261231T150000
 DTEND;TZID=Asia/Shanghai:20261231T180000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202612311700--142@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202612311700--138@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2026-12-31 
- 17:00\\n潮高估算：-1.42 米\\n建议：低潮前约2小时到低潮
+ 17:00\\n潮高估算：-1.38 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
@@ -280,10 +248,42 @@ BEGIN:VEVENT
 SUMMARY:赶海 05:00
 DTSTART;TZID=Asia/Shanghai:20270101T030000
 DTEND;TZID=Asia/Shanghai:20270101T060000
-DTSTAMP:20261222T212509Z
-UID:qingdao-bainidi-202701010500--120@calendar.local
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202701010500--122@calendar.local
 DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2027-01-01 
- 05:00\\n潮高估算：-1.20 米\\n建议：低潮前约2小时到低潮
+ 05:00\\n潮高估算：-1.22 米\\n建议：低潮前约2小时到低潮
+ 后约1小时；请注意泥滩湿滑和现场安全。
+LOCATION:青岛北站白泥地公园
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:赶海提醒
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:赶海 18:00
+DTSTART;TZID=Asia/Shanghai:20270101T160000
+DTEND;TZID=Asia/Shanghai:20270101T190000
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202701011800--110@calendar.local
+DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2027-01-01 
+ 18:00\\n潮高估算：-1.10 米\\n建议：低潮前约2小时到低潮
+ 后约1小时；请注意泥滩湿滑和现场安全。
+LOCATION:青岛北站白泥地公园
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:赶海提醒
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:赶海 06:00
+DTSTART;TZID=Asia/Shanghai:20270102T040000
+DTEND;TZID=Asia/Shanghai:20270102T070000
+DTSTAMP:20261223T211718Z
+UID:qingdao-bainidi-202701020600--125@calendar.local
+DESCRIPTION:地点：青岛北站白泥地公园\\n最低潮：2027-01-02 
+ 06:00\\n潮高估算：-1.25 米\\n建议：低潮前约2小时到低潮
  后约1小时；请注意泥滩湿滑和现场安全。
 LOCATION:青岛北站白泥地公园
 BEGIN:VALARM
